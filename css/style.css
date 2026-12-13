@@ -1470,3 +1470,11 @@ textarea.contact-input { resize: vertical; min-height: 130px; }
 .kk-cert h4{font:650 16px/1.35 system-ui,sans-serif;color:var(--text);margin:0}
 .kk-cert p{margin:0;font-size:13px;line-height:1.5;color:var(--muted)}
 /* KK-MODULE ENDE */
+
+/* Keep long translated system details inside their existing card. */
+@media(max-width: 520px) {
+  .systems-layout > * { min-width: 0; }
+  .tier-item { display: grid; grid-template-columns: minmax(75px, auto) minmax(0, 1fr); gap: 4px 14px; }
+  .tier-item > span { overflow-wrap: anywhere; }
+  .tier-detail { grid-column: 2; white-space: normal; margin-left: 0; }
+}
