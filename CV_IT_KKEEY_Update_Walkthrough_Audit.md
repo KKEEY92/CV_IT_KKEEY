@@ -30,7 +30,7 @@
 2. **Seite 2 (Anschreiben)**:
    - Anschreiben für *IT Systems Engineer*
    - Kernstationen: Johanniter Bundes-IT-Services (KRITIS, AD, Entra ID, Citrix, Windows 11 Rollouts, PowerShell) + 14 Jahre BAUHAUS.
-   - Kontakt: *Marktplatz 5, 35510 Butzbach, +49 170 413 05 92, kuck_kevin@icloud.com*.
+   - Kontakt: *35510 Butzbach, +49 170 413 05 92, kuck_kevin@icloud.com*.
 3. **Seite 3 (Lebenslauf / Profil)**:
    - Stationen: Johanniter Bundes-IT (Dez 2025 – Mai 2026), BAUHAUS (2010 – 2024).
    - Skills: AD, Entra ID, Azure, Citrix, Windows 11, PowerShell, OmniTracker, Python.

@@ -40,11 +40,8 @@ function t(obj) {
 function applyTheme() {
   document.documentElement.setAttribute('data-theme', darkMode ? 'dark' : 'light');
   document.documentElement.setAttribute('data-color-theme', colorTheme === 'orange' ? 'orange' : '');
-  document.documentElement.setAttribute('lang', lang);
+  if (!document.querySelector('main.legal-card')) document.documentElement.setAttribute('lang', lang);
 
-  localStorage.setItem('kkit_dark', String(darkMode));
-  localStorage.setItem('kkit_color', colorTheme);
-  localStorage.setItem('kkit_lang', lang);
 
   const darkBtn = document.getElementById('darkToggle');
   if (darkBtn) {
@@ -88,6 +85,7 @@ function initNav() {
   if (darkBtn) {
     darkBtn.addEventListener('click', () => {
       darkMode = !darkMode;
+      localStorage.setItem('kkit_dark', String(darkMode));
       applyTheme();
     });
   }
@@ -96,6 +94,7 @@ function initNav() {
   if (colorBtn) {
     colorBtn.addEventListener('click', () => {
       colorTheme = colorTheme === 'purple' ? 'orange' : 'purple';
+      localStorage.setItem('kkit_color', colorTheme);
       applyTheme();
     });
   }
@@ -105,6 +104,7 @@ function initNav() {
     langBtn.addEventListener('click', () => {
       const idx = LANGUAGES.indexOf(lang);
       lang = LANGUAGES[(idx + 1) % LANGUAGES.length];
+      localStorage.setItem('kkit_lang', lang);
       applyTheme();
       render();
       restartTyped();
