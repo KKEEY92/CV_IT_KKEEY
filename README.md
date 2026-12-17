@@ -2,12 +2,12 @@
 
 <div align="center">
   <img src="https://it.kkeey.dev/assets/avatar.jpg" alt="Kevin Kuck" width="140" style="border-radius:50%">
-  <h3>Kevin Kuck — IT Administrator & System Engineer</h3>
+  <h3>Kevin Kuck — IT Support, Systems Administration & IAM</h3>
   
   [![Live Demo](https://img.shields.io/badge/Live_Portfolio-CV__IT__KKEEY-1a5fa8?style=for-the-badge&logo=github&logoColor=white)](https://it.kkeey.dev/)
-  [![Language: DE/EN](https://img.shields.io/badge/Language-Bilingual_DE%2FEN-00E5FF?style=for-the-badge)]()
+  [![Website languages](https://img.shields.io/badge/Website-DE_%C2%B7_EN_%C2%B7_FR_%C2%B7_UK_%C2%B7_PL-00E5FF?style=for-the-badge)](https://it.kkeey.dev/)
   [![Framework: KKI Glass](https://img.shields.io/badge/Framework-KKI_Liquid_Glass-FF7A00?style=for-the-badge)]()
-  [![Compliance: DSGVO](https://img.shields.io/badge/Compliance-DSGVO_%2F_DDG-34A853?style=for-the-badge)]()
+  [![Bewerbungsmappe](https://img.shields.io/badge/Bewerbungsmappe-PDF-34A853?style=for-the-badge)](https://it.kkeey.dev/assets/Kevin_Kuck_Bewerbungsmappe_IT.pdf?v=20261217)
 </div>
 
 ---
@@ -15,28 +15,28 @@
 ## 🇩🇪 Deutsch
 
 ### Über dieses Repository
-Dieses Repository beherbergt das interaktive IT-Administrator-Portfolio von **Kevin Kuck**. Es demonstriert fundierte 15 Jahre praktische Betriebserfahrung in der Verwaltung komplexer Enterprise-IT-Infrastrukturen, Identity & Access Management (Active Directory, Microsoft Entra ID), Citrix-Farmen, Windows 11 Rollouts, PowerShell-Automatisierung und KRITIS-Infrastrukturen.
+Über 14 Jahre war ich bei **BAUHAUS** tätig, zunächst in Ausbildung und Verkauf, später in der Warenwirtschaft und der IT-Betreuung vor Ort. Von Dezember 2025 bis Mai 2026 arbeitete ich bei den **Johanniter Bundes-IT Services** als Junior IT-Support Agent im internen Helpdesk und übernahm Aufgaben der IT-Systemadministration.
 
 ### Kernkompetenzen & Schwerpunkte
-- 🔐 **Identity & Access Management (IAM):** Active Directory, Microsoft Entra ID (Azure AD), SSO, MFA, Rollen- & Berechtigungskonzepte (RBAC).
-- 🖥️ **Systemverwaltung & Virtualisierung:** Citrix Virtual Apps & Desktops, Windows Server 2016-2022, Windows 11 Enterprise Rollouts.
-- ⚡ **Automatisierung:** PowerShell-Skripting für Benutzer-Lifecycle, AD-Audits und Systemkonfigurationen.
-- 🛡️ **IT-Sicherheit & KRITIS:** Betriebsführung nach BSI-Grundschutz und ISO 27001 Vorgaben in sensiblen Infrastrukturen.
-- 🔒 **DSGVO & DDG Compliance:** Vollständig integrierte Seiten für Impressum (§ 5 DDG) und Datenschutz (Art. 13 DSGVO).
+- 🔐 **Identity & Access Management (IAM)** – Ich verwaltete Konten, Gruppen und Gruppenrichtlinien in einer bundesweiten Active-Directory-Umgebung mit rund 90.000 Objekten. Zugriffsrechte vergab ich nach Freigabe. Meine Entra-ID-Kenntnisse habe ich in einem Grundkurs vertieft.
+- 🖥️ **Digitale Arbeitsplätze** – Ich koordinierte Windows-11-Migrationen mit den Landesverbänden und setzte sie mit DeskCenter um. Bei Citrix-Störungen analysierte ich Fehler mit Citrix Director.
+- ⚡ **Automatisierung** – Mit PowerShell und Python automatisierte ich wiederkehrende IT-Aufgaben. Eigene Projekte dokumentiere ich im [Entwicklungsportfolio](https://kkeey.dev/).
+- 🛡️ **Datensicherheit und Support** – Laut Arbeitszeugnis war ich in einem KRITIS-relevanten Umfeld tätig. Ich dokumentierte Störungen und Lösungswege nach ITIL in OmniTracker und pflegte die Wissensdatenbank.
+- 📧 **Exchange** – Im Exchange Admin Center betreute ich Postfächer, Berechtigungen und Verteiler.
 
 ---
 
 ## 🇬🇧 English
 
 ### Overview
-This repository hosts the interactive IT System Administration portfolio of **Kevin Kuck**. It showcases 15 years of hands-on enterprise IT experience managing complex infrastructures, Identity & Access Management (Active Directory, Microsoft Entra ID), Citrix virtualization environments, Windows 11 Enterprise rollouts, PowerShell automation, and critical infrastructure (KRITIS) security standards.
+I spent more than 14 years at **BAUHAUS**, starting with a retail apprenticeship and sales, then moving into inventory management and on-site IT support. From December 2025 to May 2026, I worked as a Junior IT Support Agent on the internal help desk at **Johanniter Bundes-IT Services**, with responsibilities in systems administration.
 
 ### Core Technical Focus
-- 🔐 **Identity & Access Management (IAM):** Active Directory, Microsoft Entra ID (Azure AD), SSO, MFA, RBAC permission matrix enforcement.
-- 🖥️ **Systems Administration & Virtualization:** Citrix Virtual Apps & Desktops, Windows Server 2016-2022, Windows 11 Enterprise migrations.
-- ⚡ **Automation:** Production PowerShell scripting for automated user lifecycle provisioning, AD auditing, and policy enforcement.
-- 🛡️ **IT Security & Governance:** Operations aligned with BSI-IT-Grundschutz and ISO 27001 standards in critical infrastructure sectors.
-- 🔒 **Legal & Privacy Compliance:** Built-in legal notice (Impressum) and GDPR-compliant privacy policy.
+- 🔐 **Identity & access management (IAM)** – I managed accounts, groups and Group Policy in a nationwide Active Directory environment with around 90,000 objects. I granted access after approval and completed a foundational course in Microsoft Entra ID.
+- 🖥️ **Digital workplace** – I coordinated Windows 11 migrations with regional teams, deployed the upgrade using DeskCenter and diagnosed Citrix issues with Citrix Director.
+- ⚡ **Automation** – I used PowerShell and Python to automate recurring IT tasks. My [development portfolio](https://kkeey.dev/) documents my personal projects.
+- 🛡️ **Data security and support** – My employment reference describes the environment as relevant to critical infrastructure (KRITIS). I documented incidents and solutions in OmniTracker following ITIL practices and maintained the knowledge base.
+- 📧 **Exchange** – I managed mailboxes, permissions and distribution lists in the Exchange Admin Center.
 
 ---
 
@@ -46,7 +46,7 @@ This repository hosts the interactive IT System Administration portfolio of **Ke
 graph TD
     subgraph Client["🖥️ Client Browser"]
         UI["KKI IT Professional UI"]
-        LANG["DE / EN Language Engine"]
+        LANG["Website languages · DE / EN / FR / UK / PL"]
         THEME["Light / Dark Theme Switch"]
     end
     
@@ -84,10 +84,11 @@ python3 -m http.server 3000
 
 ---
 
-## 💼 Freelance & Contact Information
+## 💼 Kontakt / Contact
 
-**Kevin Kuck** — *IT Administrator & System Engineer*  
-Available for IT administration contracts, IAM architecture, PowerShell automation, and infrastructure projects.
+Ich suche ab sofort eine langfristige Vollzeitstelle in der internen IT, bevorzugt hybrid oder remote.
+
+I’m available immediately for a permanent, full-time role in an in-house IT team, preferably hybrid or remote.
 
 - 🌐 **Live Portfolio:** [it.kkeey.dev/](https://it.kkeey.dev/)
 - 👔 **LinkedIn:** [linkedin.com/in/kevin-kuck-it/](https://www.linkedin.com/in/kevin-kuck-it/)
