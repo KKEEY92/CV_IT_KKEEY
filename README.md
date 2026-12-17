@@ -7,7 +7,7 @@
   [![Live Demo](https://img.shields.io/badge/Live_Portfolio-CV__IT__KKEEY-1a5fa8?style=for-the-badge&logo=github&logoColor=white)](https://it.kkeey.dev/)
   [![Website languages](https://img.shields.io/badge/Website-DE_%C2%B7_EN_%C2%B7_FR_%C2%B7_UK_%C2%B7_PL-00E5FF?style=for-the-badge)](https://it.kkeey.dev/)
   [![Framework: KKI Glass](https://img.shields.io/badge/Framework-KKI_Liquid_Glass-FF7A00?style=for-the-badge)]()
-  [![Bewerbungsmappe](https://img.shields.io/badge/Bewerbungsmappe-PDF-34A853?style=for-the-badge)](https://it.kkeey.dev/assets/Kevin_Kuck_Bewerbungsmappe_IT.pdf?v=20261217)
+  [![Bewerbungsmappe](https://img.shields.io/badge/Bewerbungsmappe-PDF-34A853?style=for-the-badge)](https://it.kkeey.dev/assets/Kevin_Kuck_Bewerbungsmappe_IT.pdf?v=20261217c)
 </div>
 
 ---

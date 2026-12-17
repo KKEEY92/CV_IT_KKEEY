@@ -647,6 +647,10 @@ window.KKIT_DATA = {
     m6_c4_p: { de: 'Identitätsverwaltung · LinkedIn Learning', en: 'Identity management · LinkedIn Learning', fr: 'Gestion des identités · LinkedIn Learning', uk: 'Керування ідентичностями · LinkedIn Learning', pl: 'Zarządzanie tożsamością · LinkedIn Learning' },
     m6_c5_title: { de: 'Microsoft 365 Fundamentals', en: 'Microsoft 365 Fundamentals', fr: 'Microsoft 365 Fundamentals', uk: 'Microsoft 365 Fundamentals', pl: 'Microsoft 365 Fundamentals' },
     m6_c5_p: { de: 'MS-900 · Teile 1 und 2 · LinkedIn Learning', en: 'MS-900 · Parts 1 and 2 · LinkedIn Learning', fr: 'MS-900 · Parties 1 et 2 · LinkedIn Learning', uk: 'MS-900 · Частини 1 і 2 · LinkedIn Learning', pl: 'MS-900 · Części 1 i 2 · LinkedIn Learning' },
+    m6_c6_title: { de: 'Master AI with Gemini', en: 'Master AI with Gemini', fr: 'Master AI with Gemini', uk: 'Master AI with Gemini', pl: 'Master AI with Gemini' },
+    m6_c6_p: { de: 'Santander Open Academy · Dezember 2026 · Inhalte von Google Gemini', en: 'Santander Open Academy · December 2026 · Content by Google Gemini', fr: 'Santander Open Academy · décembre 2026 · Contenu de Google Gemini', uk: 'Santander Open Academy · грудень 2026 · Матеріали від Google Gemini', pl: 'Santander Open Academy · grudzień 2026 · Materiały od Google Gemini' },
+    m6_c7_title: { de: 'Smart Decisions with Data and AI: How Data-Driven Companies Think', en: 'Smart Decisions with Data and AI: How Data-Driven Companies Think', fr: 'Smart Decisions with Data and AI: How Data-Driven Companies Think', uk: 'Smart Decisions with Data and AI: How Data-Driven Companies Think', pl: 'Smart Decisions with Data and AI: How Data-Driven Companies Think' },
+    m6_c7_p: { de: 'Santander Open Academy · Dezember 2026', en: 'Santander Open Academy · December 2026', fr: 'Santander Open Academy · décembre 2026', uk: 'Santander Open Academy · грудень 2026', pl: 'Santander Open Academy · grudzień 2026' },
   },
   i18n: {
     navOverview:   { de: 'Überblick',     en: 'Overview',   fr: 'Aperçu',      uk: 'Огляд',       pl: 'Przegląd' },
